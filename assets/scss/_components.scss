@@ -1,0 +1,428 @@
+// COMPOSANTS //
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 3rem;
+    padding: 0 1.375rem;
+    border-radius: 0.625rem;
+    text-decoration: none;
+    font-weight: 800;
+    font-size: 0.95rem;
+    letter-spacing: 0.0125rem;
+    border: 0.0625rem solid transparent;
+    transition: all 0.2s ease;
+}
+
+.btn-orange {
+    background: var(--accent);
+    color: #fff;
+    box-shadow: 0 0.625rem 1.25rem rgba(255,122,0,0.22);
+}
+
+.btn-orange:hover {
+    background: #e96f00;
+    transform: translateY(-0.0625rem);
+}
+
+.btn-dark {
+    background: rgba(255,255,255,0.02);
+    color: #fff;
+    border-color: rgba(255,255,255,0.13);
+}
+
+.btn-dark:hover {
+    border-color: rgba(255,122,0,0.25);
+    background: rgba(255,122,0,0.06);
+}
+
+.mini-btn {
+    display: inline-block;
+    text-decoration: none;
+    background: var(--accent);
+    color: #fff;
+    font-size: 0.72rem;
+    font-weight: 800;
+    border-radius: 0.4375rem;
+    padding: 0.375rem 0.625rem;
+    letter-spacing: 0.0125rem;
+    transition: 0.2s ease;
+}
+
+.mini-btn:hover {
+    background: #e96f00;
+}
+
+
+body .auth-alert-success,
+body .auth-alert-warning,
+body .checkout-alert-success,
+body .cart-alert-success,
+body .shop-cart-success,
+body .shop-stock-message.success,
+body .detail-cart-success,
+body .reservation-success-box,
+body .admin-flash-success,
+body .checkout-alert-error,
+body .cart-alert-error,
+body .shop-stock-message.error,
+body .detail-cart-error,
+body .admin-flash-warning,
+body .admin-error-toast {
+  position: fixed !important;
+  top: 5.2rem !important;
+  bottom: auto !important;
+  right: 1.2rem !important;
+  left: auto !important;
+  z-index: 999999 !important;
+  width: 20rem;
+  max-width: calc(100% - 2rem);
+  min-height: 3.2rem;
+  margin: 0;
+  padding: 0.85rem 1rem 0.85rem 2.75rem;
+  border-radius: 0.9rem;
+  background: rgba(10, 16, 24, 0.98) !important;
+  color: #f8fafc !important;
+  box-shadow: 0 1rem 2.2rem rgba(0, 0, 0, 0.45) !important;
+  font-size: 0.9rem;
+  font-weight: 700 !important;
+  line-height: 1.35;
+  box-sizing: border-box;
+  overflow: hidden !important;
+  animation: motofixToastUnique 4.2s ease forwards !important;
+}
+
+body .auth-alert-success,
+body .checkout-alert-success,
+body .cart-alert-success,
+body .shop-cart-success,
+body .shop-stock-message.success,
+body .detail-cart-success,
+body .reservation-success-box,
+body .admin-flash-success {
+  border: 0.0625rem solid rgba(34, 197, 94, 0.35) !important;
+  border-left: 0.3rem solid #22c55e !important;
+}
+
+body .checkout-alert-error,
+body .cart-alert-error,
+body .shop-stock-message.error,
+body .detail-cart-error,
+body .admin-error-toast {
+  border: 0.0625rem solid rgba(239, 68, 68, 0.38) !important;
+  border-left: 0.3rem solid #ef4444 !important;
+}
+
+body .auth-alert-warning,
+body .admin-flash-warning {
+  border: 0.0625rem solid rgba(245, 158, 11, 0.42) !important;
+  border-left: 0.3rem solid #f59e0b !important;
+}
+
+body .auth-alert-success::before,
+body .checkout-alert-success::before,
+body .cart-alert-success::before,
+body .shop-cart-success::before,
+body .shop-stock-message.success::before,
+body .detail-cart-success::before,
+body .reservation-success-box::before,
+body .admin-flash-success::before {
+  content: "✓" !important;
+  position: absolute !important;
+  left: 0.82rem !important;
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+  width: 1.3rem;
+  height: 1.3rem;
+  border-radius: 50%;
+  background: rgba(34, 197, 94, 0.18) !important;
+  color: #86efac !important;
+  display: flex;
+  align-items: center !important;
+  justify-content: center !important;
+  font-size: 0.82rem;
+  font-weight: 900 !important;
+}
+
+body .auth-alert-warning::before,
+body .admin-flash-warning::before {
+  content: "!" !important;
+  position: absolute !important;
+  left: 0.82rem !important;
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+  width: 1.3rem;
+  height: 1.3rem;
+  border-radius: 50%;
+  background: rgba(245, 158, 11, 0.18) !important;
+  color: #fde68a !important;
+  display: flex;
+  align-items: center !important;
+  justify-content: center !important;
+  font-size: 0.82rem;
+  font-weight: 900 !important;
+}
+
+body .checkout-alert-error::before,
+body .cart-alert-error::before,
+body .shop-stock-message.error::before,
+body .detail-cart-error::before,
+body .admin-error-toast::before {
+  content: "!" !important;
+  position: absolute !important;
+  left: 0.82rem !important;
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+  width: 1.3rem;
+  height: 1.3rem;
+  border-radius: 50%;
+  background: rgba(239, 68, 68, 0.18) !important;
+  color: #fecaca !important;
+  display: flex;
+  align-items: center !important;
+  justify-content: center !important;
+  font-size: 0.82rem;
+  font-weight: 900 !important;
+}
+
+body .reservation-success-box strong {
+  margin: 0 0 0.15rem 0;
+  color: #86efac !important;
+  font-size: 0.88rem;
+}
+
+body .reservation-success-box p {
+  margin: 0;
+  color: rgba(248, 250, 252, 0.86) !important;
+  font-size: 0.84rem;
+}
+
+@keyframes motofixToastUnique {
+  0% { opacity: 0; transform: translateX(1rem); }
+  8% { opacity: 1; transform: translateX(0); }
+  82% { opacity: 1; transform: translateX(0); }
+  100% {
+    opacity: 0;
+    transform: translateX(1rem);
+    visibility: hidden;
+    pointer-events: none;
+  }
+}
+
+@media (max-width: 48rem) {
+  body .auth-alert-success,
+  body .auth-alert-warning,
+  body .checkout-alert-success,
+  body .cart-alert-success,
+  body .shop-cart-success,
+  body .shop-stock-message.success,
+  body .detail-cart-success,
+  body .reservation-success-box,
+  body .admin-flash-success,
+  body .checkout-alert-error,
+  body .cart-alert-error,
+  body .shop-stock-message.error,
+  body .detail-cart-error,
+  body .admin-flash-warning,
+  body .admin-error-toast {
+    top: 4.7rem !important;
+    right: 0.8rem !important;
+    width: calc(100% - 1.6rem);
+  }
+}
+
+
+.chat-floating {
+  position: fixed;
+  right: 1.2rem;
+  bottom: 1.2rem;
+  z-index: 99999;
+}
+
+.chat-floating-btn {
+  width: 3.5rem;
+  height: 3.5rem;
+  border: 0;
+  border-radius: 50%;
+  background: #ff2d16;
+  color: #fff;
+  font-size: 1.35rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 1rem 2rem rgba(255, 45, 22, 0.35);
+  cursor: pointer;
+}
+
+.chat-floating-box {
+  position: absolute;
+  right: 0;
+  bottom: 4.2rem;
+  width: 19rem;
+  border: 0.0625rem solid rgba(255,255,255,0.1);
+  border-radius: 1rem;
+  background: rgba(12, 18, 28, 0.98);
+  color: #fff;
+  box-shadow: 0 1.2rem 2.5rem rgba(0,0,0,0.45);
+  overflow: hidden;
+  display: none;
+}
+
+.chat-floating-box.show {
+  display: block;
+}
+
+.chat-floating-head {
+  padding: 0.85rem 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 0.0625rem solid rgba(255,255,255,0.08);
+}
+
+.chat-floating-head button {
+  width: 1.8rem;
+  height: 1.8rem;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.08);
+  color: #fff;
+  cursor: pointer;
+}
+
+.chat-floating-body {
+  padding: 1rem;
+}
+
+.chat-floating-body p {
+  margin: 0 0 0.9rem;
+  color: rgba(255,255,255,0.78);
+}
+
+.chat-page {
+  padding-top: 2rem;
+  padding-bottom: 3rem;
+}
+
+.chat-page-head {
+  margin-bottom: 1rem;
+}
+
+.chat-page-head h1 {
+  color: #fff;
+  margin: 0 0 0.35rem;
+}
+
+.chat-page-head p {
+  color: rgba(255,255,255,0.7);
+  margin: 0;
+}
+
+.chat-box,
+.admin-chat-messages {
+  border: 0.0625rem solid rgba(255,255,255,0.08);
+  border-radius: 1rem;
+  background: rgba(255,255,255,0.025);
+  padding: 1rem;
+}
+
+.chat-messages,
+.admin-chat-messages {
+  max-height: 25rem;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  margin-bottom: 1rem;
+}
+
+.chat-bubble {
+  width: fit-content;
+  max-width: 75%;
+  padding: 0.75rem 0.9rem;
+  border-radius: 1rem;
+  background: rgba(255,255,255,0.08);
+  color: #fff;
+}
+
+.chat-bubble.client {
+  align-self: flex-end;
+  background: rgba(255, 45, 22, 0.18);
+  border: 0.0625rem solid rgba(255, 45, 22, 0.3);
+}
+
+.chat-bubble.admin {
+  align-self: flex-start;
+  background: rgba(255,255,255,0.07);
+  border: 0.0625rem solid rgba(255,255,255,0.1);
+}
+
+.chat-bubble p {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.chat-bubble small {
+  display: block;
+  margin-top: 0.35rem;
+  font-size: 0.72rem;
+  color: rgba(255,255,255,0.55);
+}
+
+.chat-form {
+  display: grid;
+  gap: 0.7rem;
+}
+
+.chat-form select,
+.chat-form textarea {
+  width: 100%;
+  border: 0.0625rem solid rgba(255,255,255,0.12);
+  border-radius: 0.8rem;
+  background: rgba(255,255,255,0.045);
+  color: #fff;
+  padding: 0.8rem;
+  box-sizing: border-box;
+}
+
+.chat-form textarea {
+  resize: vertical;
+  min-height: 5rem;
+}
+
+.chat-empty,
+.chat-alert {
+  color: rgba(255,255,255,0.75);
+}
+
+.admin-table-chat {
+  min-width: 48rem;
+}
+
+@media (min-width: 781px) {
+  .admin-table-chat .admin-table-row {
+    grid-template-columns:
+      minmax(9rem, 1fr)
+      minmax(12rem, 1.2fr)
+      minmax(6rem, 0.6fr)
+      minmax(7rem, 0.75fr)
+      minmax(9rem, 0.9fr)
+      5.5rem !important;
+  }
+}
+
+@media (max-width: 48rem) {
+  .chat-floating {
+    right: 0.8rem;
+    bottom: 0.8rem;
+  }
+
+  .chat-floating-box {
+    width: calc(100vw - 1.6rem);
+  }
+
+  .chat-bubble {
+    max-width: 90%;
+  }
+}

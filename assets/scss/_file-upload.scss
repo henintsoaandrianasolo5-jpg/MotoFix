@@ -1,0 +1,53 @@
+// UPLOAD FICHIER //
+
+.file-upload-wrap {
+    display: grid;
+    gap: 0.5rem;
+}
+
+.file-upload-input {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+    width: 0.0625rem;
+    height: 0.0625rem;
+}
+
+.file-upload-label {
+    min-height: 2.75rem;
+    border-radius: 0.75rem;
+    border: 0.0625rem dashed rgba(255,255,255,0.16);
+    background: rgba(255,255,255,0.02);
+    color: #fff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 0.625rem 0.875rem;
+    cursor: pointer;
+    transition: 0.2s ease;
+    text-align: center;
+}
+
+.file-upload-label:hover {
+    border-color: rgba(255,122,0,0.28);
+    background: rgba(255,122,0,0.05);
+}
+
+.file-upload-icon {
+    font-size: 1rem;
+    line-height: 1;
+}
+
+.file-upload-text {
+    font-size: 0.9rem;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.file-upload-help {
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.78rem;
+    line-height: 1.35;
+}

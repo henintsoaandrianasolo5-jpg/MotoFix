@@ -1,0 +1,221 @@
+// CONTACT //
+
+.contact-page,
+.blog-page {
+    padding: 1rem 0 1.5rem;
+}
+
+.contact-hero,
+.blog-hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-bottom: 1rem;
+    padding: 1rem 1.125rem;
+    border: 0.0625rem solid rgba(255,255,255,0.05);
+    border-radius: 1rem;
+    background: linear-gradient(180deg, rgba(255,255,255,0.015), rgba(255,255,255,0.005));
+    box-shadow: var(--shadow);
+}
+
+.contact-label,
+.blog-label {
+    margin: 0 0 0.2rem 0;
+    color: var(--accent);
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.03rem;
+}
+
+.contact-hero-left h1,
+.blog-hero-left h1 {
+    margin: 0;
+    color: #fff;
+    font-size: 1.5rem;
+    line-height: 1.15;
+}
+
+.contact-subtitle,
+.blog-subtitle {
+    margin: 0.4rem 0 0 0;
+    color: var(--muted);
+    font-size: 0.9rem;
+    line-height: 1.45;
+    max-width: 40rem;
+}
+
+.contact-hero-actions,
+.blog-hero-actions {
+    display: flex;
+    gap: 0.625rem;
+    flex-wrap: wrap;
+}
+
+.contact-layout {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 1rem;
+    align-items: start;
+}
+
+.contact-main,
+.contact-side {
+    display: grid;
+    gap: 1rem;
+}
+
+.contact-card,
+.blog-card {
+    border: 0.0625rem solid rgba(255,255,255,0.05);
+    border-radius: 1rem;
+    background: linear-gradient(180deg, rgba(255,255,255,0.015), rgba(255,255,255,0.005));
+    box-shadow: var(--shadow);
+}
+
+.contact-card {
+    padding: 1rem;
+}
+
+.contact-card-head {
+    margin-bottom: 0.75rem;
+}
+
+.contact-card-head h2 {
+    margin: 0;
+    color: #fff;
+    font-size: 1.05rem;
+}
+
+.contact-form {
+    display: grid;
+    gap: 0.85rem;
+}
+
+.contact-form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.75rem;
+}
+
+.contact-field {
+    display: grid;
+    gap: 0.35rem;
+}
+
+.contact-field label {
+    color: #fff;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.contact-field input,
+.contact-field select,
+.contact-field textarea {
+    width: 100%;
+    border-radius: 0.75rem;
+    border: 0.0625rem solid rgba(255,255,255,0.09);
+    background: rgba(255,255,255,0.02);
+    color: #fff;
+    padding: 0 0.875rem;
+    outline: none;
+    font-size: 0.92rem;
+    transition: 0.2s ease;
+}
+
+.contact-field input,
+.contact-field select {
+    height: 2.75rem;
+}
+
+.contact-field textarea {
+    min-height: 8rem;
+    padding-top: 0.75rem;
+    padding-bottom: 0.75rem;
+    resize: vertical;
+}
+
+.contact-field input::placeholder,
+.contact-field textarea::placeholder {
+    color: #9aa3b1;
+}
+
+.contact-field select option {
+    color: #000;
+}
+
+.contact-field input:focus,
+.contact-field select:focus,
+.contact-field textarea:focus {
+    border-color: rgba(255,122,0,0.35);
+    background: rgba(255,255,255,0.03);
+}
+
+.contact-form-actions .btn {
+    min-height: 2.75rem;
+}
+
+.contact-info-list {
+    display: grid;
+    gap: 0.65rem;
+}
+
+.contact-info-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.625rem;
+    border: 0.0625rem solid rgba(255,255,255,0.05);
+    border-radius: 0.75rem;
+    background: rgba(255,255,255,0.01);
+    padding: 0.75rem;
+}
+
+.contact-info-icon {
+    width: 2rem;
+    height: 2rem;
+    border-radius: 0.625rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255,122,0,0.08);
+    border: 0.0625rem solid rgba(255,122,0,0.14);
+    color: #ff7a00;
+    flex-shrink: 0;
+}
+
+.contact-info-item h3 {
+    margin: 0 0 0.2rem 0;
+    color: #fff;
+    font-size: 0.9rem;
+}
+
+.contact-info-item p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.83rem;
+    line-height: 1.4;
+}
+
+.contact-quick-links {
+    display: grid;
+    gap: 0.45rem;
+}
+
+.contact-quick-links a {
+    color: var(--muted);
+    text-decoration: none;
+    border: 0.0625rem solid rgba(255,255,255,0.05);
+    background: rgba(255,255,255,0.01);
+    border-radius: 0.65rem;
+    padding: 0.65rem 0.75rem;
+    font-size: 0.84rem;
+    transition: 0.2s ease;
+}
+
+.contact-quick-links a:hover {
+    color: #fff;
+    border-color: rgba(255,122,0,0.18);
+    background: rgba(255,122,0,0.04);
+}

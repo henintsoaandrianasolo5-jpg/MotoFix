@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="55%" stop-color="#151b24"/>
+      <stop offset="100%" stop-color="#0b0f15"/>
+    </linearGradient>
+    <linearGradient id="accent2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff7a00" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#ffb347" stop-opacity="0.7"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#bg2)"/>
+  <circle cx="1320" cy="160" r="250" fill="#ff7a00" opacity="0.12"/>
+  <circle cx="250" cy="220" r="180" fill="#ffb347" opacity="0.08"/>
+  <circle cx="300" cy="860" r="280" fill="#ff3d2e" opacity="0.08"/>
+  <path d="M140 760c94-84 181-128 281-140 142-17 288 34 425 18 135-15 245-75 371-176 74-59 154-96 253-114v84c-74 16-133 44-195 94-149 120-281 188-440 206-148 17-294-33-427-17-86 10-162 43-268 123z" fill="url(#accent2)" opacity="0.62"/>
+  <path d="M360 360h420a56 56 0 0 1 56 56v168a56 56 0 0 1-56 56H360a56 56 0 0 1-56-56V416a56 56 0 0 1 56-56z" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.12" stroke-width="8"/>
+  <circle cx="450" cy="468" r="54" fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="10"/>
+  <path d="M398 560c30-38 63-57 99-57 37 0 68 18 98 57" fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="10" stroke-linecap="round"/>
+  <path d="M690 450h270" stroke="#ffffff" stroke-opacity="0.2" stroke-width="12" stroke-linecap="round"/>
+  <path d="M690 510h210" stroke="#ffffff" stroke-opacity="0.16" stroke-width="12" stroke-linecap="round"/>
+  <path d="M690 570h160" stroke="#ffffff" stroke-opacity="0.14" stroke-width="12" stroke-linecap="round"/>
+  <text x="980" y="190" fill="#ffffff" fill-opacity="0.1" font-size="102" font-family="Arial, Helvetica, sans-serif" font-weight="700">CREATE ACCOUNT</text>
+</svg>

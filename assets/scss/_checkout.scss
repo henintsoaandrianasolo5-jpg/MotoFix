@@ -1,0 +1,1831 @@
+// COMMANDE / CHECKOUT //
+
+.checkout-page {
+  padding: 3rem 0;
+}
+
+.checkout-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.45fr) minmax(18rem, 0.9fr);
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.checkout-form-card,
+.checkout-summary-card,
+.checkout-success-card,
+.mes-commandes-card {
+  background: #0f1722;
+  border: 0.0625rem solid rgba(255, 255, 255, 0.08);
+  border-radius: 1.5rem;
+  padding: 1.5rem;
+  box-shadow: 0 1.25rem 3rem rgba(0, 0, 0, 0.28);
+  color: #f3f6fb;
+}
+
+.checkout-form-card *,
+.checkout-summary-card *,
+.checkout-success-card *,
+.mes-commandes-card * {
+  color: inherit;
+}
+
+.checkout-form-card h1,
+.checkout-summary-card h2,
+.checkout-success-card h1,
+.mes-commandes-head h1 {
+  color: #fff;
+  margin-bottom: 0.75rem;
+}
+
+.checkout-muted,
+.mes-commandes-head p,
+.mes-commandes-muted {
+  color: rgba(243, 246, 251, 0.76);
+  margin-bottom: 1.25rem;
+}
+
+.checkout-form {
+  display: grid;
+  gap: 1rem;
+}
+
+.checkout-field {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.checkout-field label {
+  color: #fff;
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.checkout-field input,
+.checkout-field textarea,
+.admin-field select {
+  width: 100%;
+  border: 0.0625rem solid rgba(255, 255, 255, 0.12);
+  border-radius: 1rem;
+  background: rgba(255, 255, 255, 0.04);
+  color: #fff;
+  padding: 0.95rem 1rem;
+  font: inherit;
+  outline: none;
+}
+
+.checkout-field input::placeholder,
+.checkout-field textarea::placeholder {
+  color: rgba(243, 246, 251, 0.4);
+}
+
+.checkout-field input:focus,
+.checkout-field textarea:focus,
+.admin-field select:focus {
+  border-color: rgba(255, 61, 46, 0.6);
+  box-shadow: 0 0 0 0.2rem rgba(255, 61, 46, 0.12);
+}
+
+.checkout-field textarea {
+  min-height: 8rem;
+  resize: vertical;
+}
+
+.checkout-alert-error {
+  background: rgba(239, 68, 68, 0.12);
+  color: #ffd4d4;
+  border: 0.0625rem solid rgba(239, 68, 68, 0.25);
+  padding: 0.9rem 1rem;
+  border-radius: 1rem;
+  margin-bottom: 1rem;
+}
+
+.checkout-error {
+  color: #ffb4b4;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.payment-methods {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.payment-method-card {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem;
+  border-radius: 1rem;
+  border: 0.0625rem solid rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.03);
+  cursor: pointer;
+}
+
+.payment-method-card input {
+  accent-color: #ff5a2a;
+}
+
+.checkout-summary-list,
+.mes-commandes-list,
+.mes-commandes-items {
+  display: grid;
+  gap: 1rem;
+}
+
+.checkout-summary-item,
+.mes-commandes-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 0.0625rem solid rgba(255, 255, 255, 0.08);
+}
+
+.checkout-summary-item p {
+  margin-top: 0.3rem;
+  color: rgba(243, 246, 251, 0.72);
+}
+
+.checkout-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 1.25rem;
+  padding-top: 1rem;
+  border-top: 0.0625rem solid rgba(255, 255, 255, 0.08);
+  color: #fff;
+  font-size: 1.05rem;
+}
+
+.checkout-success,
+.mes-commandes-page {
+  padding: 3rem 0;
+}
+
+.checkout-success-infos,
+.mes-commandes-infos {
+  margin: 1.5rem 0;
+  display: grid;
+  gap: 0.6rem;
+}
+
+.checkout-success-actions,
+.mes-commandes-actions {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.checkout-form button,
+.checkout-success-actions .btn,
+.mes-commandes-actions .btn {
+  min-width: 12rem;
+  justify-content: center;
+}
+
+.mes-commandes-head {
+  margin-bottom: 1.5rem;
+}
+
+.mes-commandes-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: start;
+  margin-bottom: 1rem;
+}
+
+.commande-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.45rem 0.8rem;
+  border-radius: 999rem;
+  background: rgba(255, 122, 0, 0.14);
+  color: #ffb36b;
+  border: 0.0625rem solid rgba(255, 122, 0, 0.24);
+  font-weight: 700;
+}
+
+.mes-commandes-item-right {
+  text-align: right;
+}
+
+.admin-table-orders .admin-table-row,
+.admin-table-order-items .admin-table-row {
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+}
+
+.admin-table-order-items .admin-table-row {
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+}
+
+.order-detail-grid {
+  display: grid;
+  gap: 0.75rem;
+}
+
+@media (max-width: 62rem) {
+  .checkout-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-table-orders .admin-table-row.head,
+  .admin-table-order-items .admin-table-row.head {
+    display: none;
+  }
+
+  .admin-table-orders .admin-table-row,
+  .admin-table-order-items .admin-table-row {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+    padding: 1rem;
+  }
+
+  .admin-table-orders .admin-table-row > *,
+  .admin-table-order-items .admin-table-row > * {
+    min-width: 0;
+  }
+
+  .admin-table-orders .admin-table-row > [data-label]::before,
+  .admin-table-order-items .admin-table-row > [data-label]::before {
+    content: attr(data-label);
+    display: block;
+    margin-bottom: 0.25rem;
+    color: rgba(243, 246, 251, 0.62);
+    font-size: 0.78rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+}
+
+@media (max-width: 48rem) {
+  .checkout-page,
+  .checkout-success,
+  .mes-commandes-page {
+    padding: 2rem 0;
+  }
+
+  .checkout-form-card,
+  .checkout-summary-card,
+  .checkout-success-card,
+  .mes-commandes-card,
+  .admin-content .admin-card {
+    padding: 1rem;
+  }
+
+  .checkout-form button,
+  .checkout-success-actions .btn,
+  .mes-commandes-actions .btn {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .mes-commandes-row,
+  .mes-commandes-item,
+  .checkout-summary-item {
+    flex-direction: column;
+  }
+
+  .mes-commandes-item-right {
+    text-align: left;
+  }
+
+  .checkout-summary-item,
+  .mes-commandes-item {
+    gap: 0.5rem;
+  }
+
+  .payment-method-card {
+    align-items: flex-start;
+  }
+}
+
+
+.admin-table.admin-table-orders {
+  width: 100%;
+  min-width: 64rem;
+}
+
+.admin-table-orders .admin-table-row {
+  grid-template-columns:
+    4rem
+    minmax(13rem, 1.6fr)
+    minmax(9rem, 1fr)
+    minmax(8rem, 0.9fr)
+    minmax(7rem, 0.8fr)
+    minmax(10rem, 1fr)
+    minmax(5rem, 0.6fr);
+}
+
+.admin-table-orders small {
+  display: block;
+  margin-top: 0.25rem;
+  color: var(--admin-muted);
+  font-size: 0.78rem;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+
+.admin-table-orders .admin-actions {
+  justify-content: flex-start;
+}
+
+@media (min-width: 781px) {
+  .admin-content {
+    min-height: calc(100vh - 2.5rem);
+  }
+}
+
+
+.admin-table.admin-table-clients {
+  width: 100%;
+  min-width: 68rem;
+}
+
+.admin-table-clients .admin-table-row {
+  grid-template-columns:
+    4rem
+    minmax(12rem, 1.2fr)
+    minmax(15rem, 1.5fr)
+    6rem
+    7.5rem
+    8rem
+    minmax(10rem, 1fr);
+}
+
+.admin-table-clients .admin-table-row > * {
+  min-width: 0;
+}
+
+.admin-table-clients .admin-table-row > span {
+  overflow-wrap: anywhere;
+  word-break: normal;
+}
+
+.admin-table-clients .admin-table-row > span:nth-child(7) {
+  overflow-wrap: normal;
+}
+
+.admin-table-clients .admin-badge {
+  white-space: nowrap;
+}
+
+
+.admin-card {
+  min-width: 0;
+}
+
+.admin-table-wrap {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.admin-table-wrap-clients {
+  max-height: calc(100vh - 22rem);
+  overflow: auto;
+  padding-bottom: 0.35rem;
+}
+
+.admin-table.admin-table-clients {
+  width: max-content;
+  min-width: 100%;
+}
+
+.admin-table-clients .admin-table-row {
+  grid-template-columns:
+    4rem
+    12rem
+    17rem
+    6rem
+    7rem
+    8rem
+    10rem;
+}
+
+.admin-table-clients .admin-table-row.head {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+}
+
+.admin-table-clients .admin-table-row > * {
+  min-width: 0;
+}
+
+.admin-table-clients .admin-table-row > span {
+  overflow-wrap: anywhere;
+  word-break: normal;
+}
+
+.admin-table-clients .admin-badge {
+  white-space: nowrap;
+}
+
+@media (max-width: 780px) {
+  .admin-table-wrap-clients {
+    max-height: none;
+  }
+}
+
+
+.admin-table-wrap-clients {
+  max-height: none;
+  overflow: visible;
+  padding-bottom: 0;
+}
+
+.admin-table.admin-table-clients {
+  width: 100%;
+  min-width: 0;
+  display: grid;
+  gap: 0.5rem;
+}
+
+.admin-table-clients .admin-table-row {
+  grid-template-columns:
+    3.5rem
+    minmax(9rem, 1fr)
+    minmax(15rem, 1.5fr)
+    5.5rem
+    6.5rem
+    7rem
+    minmax(7.5rem, 0.8fr);
+}
+
+.admin-table-head-clients {
+  position: static;
+}
+
+.admin-table-body-clients {
+  max-height: 25rem;
+  overflow-y: auto;
+  overflow-x: hidden;
+  display: grid;
+  gap: 0.5rem;
+  padding-right: 0.25rem;
+}
+
+.admin-table-clients .admin-table-row > span {
+  overflow-wrap: anywhere;
+}
+
+.admin-table-clients .admin-table-row > span:nth-child(1),
+.admin-table-clients .admin-table-row > span:nth-child(4),
+.admin-table-clients .admin-table-row > span:nth-child(5),
+.admin-table-clients .admin-table-row > span:nth-child(6) {
+  white-space: nowrap;
+}
+
+@media (max-width: 780px) {
+  .admin-table-body-clients {
+    max-height: none;
+    overflow: visible;
+    padding-right: 0;
+  }
+}
+
+
+.admin-table-wrap-clients {
+  width: 100%;
+  max-width: 100%;
+  overflow: hidden;
+}
+
+.admin-table.admin-table-clients {
+  width: 100%;
+  min-width: 0;
+}
+
+.admin-table-clients .admin-table-row {
+  width: 100%;
+  box-sizing: border-box;
+  grid-template-columns: 4rem 1.15fr 1.55fr 5.5rem 6.5rem 7rem 9rem;
+  gap: 0.6rem;
+  padding-left: 0.9rem;
+  padding-right: 0.9rem;
+}
+
+.admin-table-head-clients {
+  overflow: hidden;
+}
+
+.admin-table-body-clients {
+  max-height: 25rem;
+  overflow-y: auto;
+  overflow-x: hidden;
+  display: grid;
+  gap: 0.5rem;
+  padding-right: 0.25rem;
+}
+
+.admin-table-clients .admin-table-row > span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.admin-table-clients .admin-table-row > span:nth-child(1),
+.admin-table-clients .admin-table-row > span:nth-child(4),
+.admin-table-clients .admin-table-row > span:nth-child(5),
+.admin-table-clients .admin-table-row > span:nth-child(6) {
+  white-space: nowrap;
+}
+
+.admin-table-clients .admin-table-row > span:nth-child(7) {
+  white-space: normal;
+  overflow-wrap: normal;
+  line-height: 1.35;
+}
+
+@media (max-width: 780px) {
+  .admin-table-wrap-clients {
+    overflow-x: auto;
+  }
+
+  .admin-table.admin-table-clients {
+    min-width: 58rem;
+  }
+
+  .admin-table-body-clients {
+    max-height: none;
+    overflow: visible;
+    padding-right: 0;
+  }
+}
+
+
+.admin-table-wrap {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  overflow-x: hidden;
+}
+
+.admin-table-row {
+  box-sizing: border-box;
+}
+
+.admin-table-row > * {
+  min-width: 0;
+}
+
+
+.admin-table.admin-table-products {
+  width: 100%;
+  min-width: 0;
+}
+
+.admin-table-products .admin-table-row {
+  grid-template-columns:
+    minmax(12rem, 1.5fr)
+    minmax(6rem, 0.75fr)
+    minmax(7rem, 0.85fr)
+    minmax(6rem, 0.75fr)
+    5.8rem
+    6.2rem
+    9.5rem;
+  gap: 0.55rem;
+  padding-left: 0.9rem;
+  padding-right: 0.9rem;
+}
+
+.admin-table-products .admin-prod {
+  min-width: 0;
+}
+
+.admin-table-products .admin-prod-name,
+.admin-table-products .admin-table-row > span {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.admin-table-products .admin-badge {
+  max-width: 100%;
+  padding: 0.28rem 0.5rem;
+  font-size: 0.78rem;
+}
+
+.admin-table-products .admin-actions {
+  justify-content: flex-end;
+  gap: 0.35rem;
+}
+
+.admin-table-products .admin-actions .btn {
+  padding: 0 0.55rem;
+  font-size: 0.78rem;
+}
+
+
+.admin-table.admin-table-orders:not(.admin-table-clients) {
+  width: 100%;
+  min-width: 0;
+}
+
+.admin-table-orders:not(.admin-table-clients) .admin-table-row {
+  grid-template-columns:
+    3.5rem
+    minmax(12rem, 1.35fr)
+    minmax(8rem, 0.9fr)
+    minmax(7rem, 0.8fr)
+    6.7rem
+    minmax(8.5rem, 0.85fr)
+    4.8rem;
+  gap: 0.55rem;
+  padding-left: 0.9rem;
+  padding-right: 0.9rem;
+}
+
+.admin-table-orders:not(.admin-table-clients) .admin-table-row > span {
+  min-width: 0;
+}
+
+.admin-table-orders:not(.admin-table-clients) .admin-table-row > span:nth-child(6) {
+  white-space: normal;
+  line-height: 1.35;
+}
+
+.admin-table-orders:not(.admin-table-clients) .admin-actions {
+  justify-content: flex-end;
+}
+
+.admin-table-orders:not(.admin-table-clients) .admin-actions .btn {
+  padding: 0 0.6rem;
+  font-size: 0.78rem;
+}
+
+
+.admin-table-wrap-clients {
+  overflow: hidden;
+}
+
+.admin-table-clients .admin-table-row {
+  grid-template-columns:
+    3.5rem
+    minmax(9rem, 1fr)
+    minmax(14rem, 1.45fr)
+    5.3rem
+    6.2rem
+    6.8rem
+    minmax(8.5rem, 0.85fr);
+  gap: 0.5rem;
+}
+
+.admin-table-clients .admin-table-row > span:nth-child(7) {
+  white-space: normal;
+  overflow-wrap: normal;
+  line-height: 1.25;
+}
+
+.admin-table-head-clients > span:nth-child(7) {
+  font-size: 0.75rem;
+}
+
+@media (max-width: 900px) {
+  .admin-table-wrap {
+    overflow-x: auto;
+  }
+
+  .admin-table.admin-table-products {
+    min-width: 58rem;
+  }
+
+  .admin-table.admin-table-orders:not(.admin-table-clients) {
+    min-width: 58rem;
+  }
+
+  .admin-table.admin-table-clients {
+    min-width: 58rem;
+  }
+}
+
+
+.admin-table-wrap {
+  max-width: 100%;
+}
+
+
+.admin-table.admin-table-orders:not(.admin-table-clients):not(.admin-table-dashboard-orders) {
+  width: 100%;
+  min-width: 0;
+}
+
+.admin-table-orders:not(.admin-table-clients):not(.admin-table-dashboard-orders) .admin-table-row {
+  grid-template-columns:
+    3.2rem
+    minmax(10.5rem, 1.5fr)
+    minmax(7.2rem, 1fr)
+    7rem
+    6.2rem
+    minmax(8.8rem, 1fr)
+    4.8rem !important;
+  gap: 0.5rem;
+  padding-left: 0.85rem;
+  padding-right: 0.85rem;
+}
+
+.admin-table-orders:not(.admin-table-clients):not(.admin-table-dashboard-orders) .admin-table-row > * {
+  min-width: 0;
+}
+
+.admin-table-orders:not(.admin-table-clients):not(.admin-table-dashboard-orders) .admin-table-row > span:nth-child(2) small,
+.admin-table-orders:not(.admin-table-clients):not(.admin-table-dashboard-orders) .admin-table-row > span:nth-child(3) small {
+  display: inline-block;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+.admin-table-orders:not(.admin-table-clients):not(.admin-table-dashboard-orders) .admin-table-row > span:nth-child(6) {
+  white-space: normal !important;
+  line-height: 1.3;
+}
+
+.admin-table-orders:not(.admin-table-clients):not(.admin-table-dashboard-orders) .admin-actions {
+  justify-content: flex-end !important;
+}
+
+.admin-table-orders:not(.admin-table-clients):not(.admin-table-dashboard-orders) .admin-actions .btn {
+  min-width: 0;
+  padding: 0 0.58rem;
+}
+
+
+.admin-table-wrap-clients {
+  overflow-x: hidden !important;
+  overflow-y: hidden !important;
+}
+
+.admin-table.admin-table-clients {
+  width: 100%;
+  min-width: 0;
+}
+
+.admin-table-clients .admin-table-row {
+  grid-template-columns:
+    3.2rem
+    minmax(8.5rem, 1.1fr)
+    minmax(13rem, 1.45fr)
+    5rem
+    6rem
+    6.4rem
+    minmax(10.2rem, 1fr) !important;
+  gap: 0.5rem;
+  padding-left: 0.85rem;
+  padding-right: 0.85rem;
+}
+
+.admin-table-clients .admin-table-row > * {
+  min-width: 0;
+}
+
+.admin-table-clients .admin-table-row > span:nth-child(2),
+.admin-table-clients .admin-table-row > span:nth-child(3) {
+  overflow-wrap: anywhere;
+}
+
+.admin-table-clients .admin-table-row > span:nth-child(4),
+.admin-table-clients .admin-table-row > span:nth-child(5),
+.admin-table-clients .admin-table-row > span:nth-child(6) {
+  white-space: nowrap !important;
+}
+
+.admin-table-head-clients > span:nth-child(7),
+.admin-table-clients .admin-table-row > span:nth-child(7) {
+  white-space: normal !important;
+  overflow: visible !important;
+  line-height: 1.28;
+}
+
+.admin-table-body-clients {
+  display: grid;
+  gap: 0.5rem;
+  max-height: 28rem;
+  overflow-y: auto !important;
+  overflow-x: hidden !important;
+  padding-right: 0.15rem;
+}
+
+@media (max-width: 1100px) {
+  .admin-table-wrap,
+  .admin-table-wrap-clients {
+    overflow-x: auto !important;
+  }
+
+  .admin-table.admin-table-orders:not(.admin-table-clients):not(.admin-table-dashboard-orders),
+  .admin-table.admin-table-clients {
+    min-width: 58rem;
+  }
+}
+
+.payment-methods {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.payment-method-card {
+  position: relative;
+  min-height: 8.5rem;
+  align-items: stretch;
+  padding: 0.75rem;
+}
+
+.payment-method-card input {
+  position: absolute;
+  top: 0.8rem;
+  right: 0.8rem;
+}
+
+.payment-method-card:has(input:checked) {
+  border-color: rgba(255, 61, 46, 0.75);
+  background: rgba(255, 61, 46, 0.10);
+  box-shadow: 0 0 0 0.18rem rgba(255, 61, 46, 0.10);
+}
+
+.payment-method-content {
+  width: 100%;
+  display: grid;
+  gap: 0.65rem;
+}
+
+.payment-method-content img {
+  width: 100%;
+  height: 4.2rem;
+  object-fit: contain;
+  border-radius: 0.85rem;
+  background: #fff;
+  padding: 0.35rem;
+}
+
+.payment-method-content strong {
+  display: block;
+  color: #fff;
+  font-size: 0.95rem;
+}
+
+.payment-method-content small,
+.payment-help {
+  color: rgba(243, 246, 251, 0.68);
+  font-size: 0.82rem;
+}
+
+.payment-help {
+  margin: 0.25rem 0 0;
+}
+
+@media (max-width: 48rem) {
+  .payment-methods {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+.payment-methods {
+  gap: 0.85rem;
+}
+
+.payment-method-card {
+  min-height: 7.6rem;
+  padding: 0.85rem;
+  border-radius: 1rem;
+  cursor: pointer !important;
+}
+
+.payment-method-card:has(input:checked) {
+  border-color: rgba(255, 61, 46, 0.55) !important;
+  background: rgba(255, 61, 46, 0.08) !important;
+  box-shadow: none !important;
+}
+
+.payment-method-content {
+  gap: 0.55rem;
+}
+
+.payment-method-content img {
+  height: 3.8rem;
+  padding: 0.45rem;
+  background: #ffffff !important;
+}
+
+.payment-method-content small {
+  line-height: 1.35;
+}
+
+.payment-help {
+  margin-top: 0.5rem;
+  line-height: 1.45;
+}
+
+
+.payment-methods-logos {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.payment-methods-logos .payment-method-card {
+  position: relative;
+  display: block;
+  padding: 0;
+  border: none;
+  background: transparent;
+}
+
+.payment-methods-logos .payment-method-card input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.payment-methods-logos .payment-method-content {
+  min-height: 8.5rem;
+  padding: 1rem;
+  border-radius: 1.1rem;
+  border: 0.12rem solid rgba(255, 255, 255, 0.10);
+  background: rgba(255, 255, 255, 0.035);
+  display: grid;
+  place-items: center;
+  gap: 0.7rem;
+  text-align: center;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.payment-methods-logos .payment-method-content img {
+  max-width: 7.5rem;
+  max-height: 3.2rem;
+  object-fit: contain;
+  display: block;
+}
+
+.payment-methods-logos .payment-method-content strong {
+  font-size: 0.95rem;
+  color: #fff;
+}
+
+.payment-methods-logos .payment-method-card input:checked + .payment-method-content {
+  border-color: #ff3d2e;
+  background: rgba(255, 61, 46, 0.10);
+  box-shadow: 0 0 0 0.18rem rgba(255, 61, 46, 0.16);
+  transform: translateY(-0.08rem);
+}
+
+@media (max-width: 42rem) {
+  .payment-methods-logos {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+.payment-methods-logos .payment-method-content {
+  min-height: 6.8rem;
+  padding: 0.9rem;
+  border: none !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  gap: 0;
+}
+
+.payment-methods-logos .payment-method-content img {
+  width: 100%;
+  max-width: 10rem;
+  max-height: 4.6rem;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto;
+  opacity: 0.72 !important;
+  transition: opacity 0.2s ease, transform 0.2s ease, filter 0.2s ease !important;
+}
+
+.payment-methods-logos .payment-method-content strong {
+  display: none;
+}
+
+.payment-methods-logos .payment-method-card input:checked + .payment-method-content {
+  border: none !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  transform: none !important;
+}
+
+.payment-methods-logos .payment-method-card input:checked + .payment-method-content img {
+  opacity: 1 !important;
+  transform: scale(1.03) !important;
+  filter: none !important;
+}
+
+.payment-methods-logos .payment-method-card input:not(:checked) + .payment-method-content img {
+  filter: grayscale(0.05) !important;
+}
+
+
+.payment-methods-logos {
+  align-items: stretch !important;
+}
+
+.payment-methods-logos .payment-method-card {
+  height: 7.6rem;
+}
+
+.payment-methods-logos .payment-method-content {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  padding: 0;
+  border-radius: 1rem;
+  overflow: hidden !important;
+  background: transparent !important;
+  border: 0.12rem solid transparent !important;
+  box-shadow: none !important;
+}
+
+.payment-methods-logos .payment-method-content img {
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  object-fit: contain;
+  display: block;
+  margin: 0;
+  opacity: 0.78 !important;
+}
+
+.payment-methods-logos .payment-method-card input:checked + .payment-method-content {
+  border-color: #ff3d2e !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  transform: none !important;
+}
+
+.payment-methods-logos .payment-method-card input:checked + .payment-method-content img {
+  opacity: 1 !important;
+  transform: none !important;
+}
+
+.payment-checking {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 1.2rem;
+  background: rgba(5, 8, 12, 0.72);
+  backdrop-filter: blur(0.35rem);
+}
+
+.payment-checking.show {
+  display: flex;
+}
+
+.payment-checking-box {
+  width: min(22rem, 100%);
+  padding: 1.6rem;
+  border-radius: 1.2rem;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: #111923;
+  color: #ffffff;
+  text-align: center;
+  box-shadow: 0 1rem 2.5rem rgba(0, 0, 0, 0.35);
+}
+
+.payment-checking-box strong {
+  display: block;
+  margin-top: 0.9rem;
+  font-size: 1rem;
+}
+
+.payment-checking-box span {
+  display: block;
+  margin-top: 0.35rem;
+  color: rgba(255, 255, 255, 0.68);
+  font-size: 0.9rem;
+}
+
+.payment-checking-loader {
+  width: 2.8rem;
+  height: 2.8rem;
+  margin: 0 auto;
+  border-radius: 50%;
+  border: 0.28rem solid rgba(255, 255, 255, 0.16);
+  border-top-color: #ff1900;
+  animation: paymentCheckingSpin 0.8s linear infinite;
+}
+
+@keyframes paymentCheckingSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.checkout-success-card--enhanced {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.checkout-success-hero {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 0.0625rem solid rgba(255, 255, 255, 0.08);
+}
+
+.checkout-success-icon {
+  flex: 0 0 4.5rem;
+  width: 4.5rem;
+  height: 4.5rem;
+  border-radius: 1.25rem;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0.02));
+  border: 0.0625rem solid rgba(255, 255, 255, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.checkout-success-icon svg {
+  width: 3rem;
+  height: 3rem;
+}
+
+.checkout-success-hero-content {
+  flex: 1;
+}
+
+.checkout-success-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.45rem 0.8rem;
+  border-radius: 999rem;
+  background: rgba(255, 90, 42, 0.12);
+  border: 0.0625rem solid rgba(255, 90, 42, 0.22);
+  color: #ff9d7a;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  margin-bottom: 0.85rem;
+}
+
+.checkout-success-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.checkout-success-detail-card,
+.checkout-success-status-box,
+.checkout-success-next-step {
+  background: rgba(255, 255, 255, 0.03);
+  border: 0.0625rem solid rgba(255, 255, 255, 0.08);
+  border-radius: 1.1rem;
+}
+
+.checkout-success-detail-card,
+.checkout-success-status-box {
+  padding: 1rem;
+}
+
+.checkout-success-detail-card strong,
+.checkout-success-status-box strong {
+  display: block;
+  margin-top: 0.45rem;
+  color: #fff;
+  font-size: 1.05rem;
+  overflow-wrap: anywhere;
+}
+
+.checkout-success-detail-card small {
+  display: block;
+  margin-top: 0.45rem;
+  color: rgba(243, 246, 251, 0.6);
+  line-height: 1.45;
+}
+
+.checkout-success-label {
+  display: block;
+  color: rgba(243, 246, 251, 0.66);
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.checkout-success-status-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.checkout-success-next-step {
+  padding: 1.15rem 1.2rem;
+}
+
+.checkout-success-next-step h2 {
+  margin-bottom: 0.5rem;
+  color: #fff;
+  font-size: 1.05rem;
+}
+
+.checkout-success-next-step p {
+  margin: 0;
+  color: rgba(243, 246, 251, 0.78);
+  line-height: 1.65;
+}
+
+@media (max-width: 48rem) {
+  .checkout-success-hero {
+    flex-direction: column;
+  }
+
+  .checkout-success-grid,
+  .checkout-success-status-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+.mes-commandes-page,
+.checkout-success {
+  min-height: calc(100vh - 9rem);
+}
+
+.mes-commandes-card {
+  width: 100%;
+  overflow: hidden;
+}
+
+.mes-commandes-list {
+  display: grid;
+  gap: 1rem;
+}
+
+.mes-commandes-item {
+  align-items: flex-start;
+  border-bottom: none;
+  border-radius: 1.35rem;
+  background: #0f1722;
+  border: 0.0625rem solid rgba(255, 255, 255, 0.08);
+  padding: 1.4rem;
+  box-shadow: 0 1.1rem 2.4rem rgba(0, 0, 0, 0.22);
+}
+
+.mes-commandes-row {
+  margin-bottom: 0;
+}
+
+.mes-commandes-infos {
+  margin: 1.1rem 0;
+}
+
+.mes-commandes-actions {
+  margin-top: 1rem;
+}
+
+.order-detail-grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.order-detail-grid .mes-commandes-card {
+  padding: 1.4rem;
+}
+
+.mes-commandes-items {
+  display: grid;
+  gap: 0;
+}
+
+.mes-commandes-items .mes-commandes-item {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 1rem;
+  box-shadow: none;
+  border-radius: 0;
+  border: none;
+  border-bottom: 0.0625rem solid rgba(255, 255, 255, 0.08);
+  background: transparent;
+  padding: 1rem 0;
+}
+
+.mes-commandes-item-right {
+  text-align: right;
+  white-space: nowrap;
+}
+
+@media (max-width: 48rem) {
+  .mes-commandes-page {
+    padding: 2rem 0;
+  }
+
+  .mes-commandes-item,
+  .order-detail-grid .mes-commandes-card {
+    padding: 1rem;
+  }
+
+  .mes-commandes-items .mes-commandes-item {
+    grid-template-columns: 1fr;
+  }
+
+  .mes-commandes-item-right {
+    text-align: left;
+    white-space: normal;
+  }
+}
+
+
+.mes-commandes-page {
+  padding-top: 5rem;
+  padding-bottom: 4rem;
+}
+
+.mes-commandes-head {
+  margin-bottom: 1.8rem;
+}
+
+.mes-commandes-head h1 {
+  margin-top: 0;
+  line-height: 1.15;
+}
+
+.mes-commandes-page .mes-commandes-card + .mes-commandes-card {
+  margin-top: 1.5rem;
+}
+
+@media (max-width: 48rem) {
+  .mes-commandes-page {
+    padding-top: 4rem;
+  }
+}
+
+
+.payment-methods-logos {
+  grid-template-columns: repeat(3, 13rem) !important;
+  justify-content: start !important;
+  align-items: center !important;
+  gap: 1.2rem;
+}
+
+.payment-methods-logos .payment-method-card,
+.payment-methods-logos .payment-method-card:has(input:checked) {
+  width: 13rem;
+  height: 6.1rem;
+  padding: 0;
+  border: none !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  transform: none !important;
+}
+
+.payment-methods-logos .payment-method-content {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  padding: 0.25rem;
+  border-radius: 1rem;
+  border: 0.12rem solid transparent !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  overflow: hidden !important;
+  display: flex;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+.payment-methods-logos .payment-method-content img {
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto;
+  opacity: 0.78 !important;
+  transform: none !important;
+}
+
+.payment-methods-logos .payment-method-card input:checked + .payment-method-content {
+  border-color: #ff1900 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  transform: none !important;
+}
+
+.payment-methods-logos .payment-method-card input:checked + .payment-method-content img {
+  opacity: 1 !important;
+  transform: none !important;
+}
+
+@media (max-width: 48rem) {
+  .payment-methods-logos {
+    grid-template-columns: 1fr !important;
+  }
+
+  .payment-methods-logos .payment-method-card,
+  .payment-methods-logos .payment-method-card:has(input:checked) {
+    width: 100%;
+    max-width: 13rem;
+  }
+}
+
+
+.payment-methods-logos {
+  grid-template-columns: repeat(3, 13.4rem) !important;
+  gap: 1.5rem;
+}
+
+.payment-methods-logos .payment-method-card,
+.payment-methods-logos .payment-method-card:has(input:checked) {
+  width: 13.4rem;
+  height: 6.25rem;
+  padding: 0;
+  border: none !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  overflow: visible !important;
+}
+
+.payment-methods-logos .payment-method-content {
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border-radius: 0.9rem;
+  border: 0.12rem solid transparent !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  overflow: hidden !important;
+}
+
+.payment-methods-logos .payment-method-content img {
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  object-fit: cover;
+  object-position: center !important;
+  display: block;
+  margin: 0;
+  border-radius: 0.78rem;
+  opacity: 0.82 !important;
+}
+
+.payment-methods-logos .payment-method-card input:checked + .payment-method-content {
+  border-color: #ff1900 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+.payment-methods-logos .payment-method-card input:checked + .payment-method-content img {
+  opacity: 1 !important;
+}
+
+
+.payment-methods-logos {
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: 0.85rem;
+}
+
+.payment-methods-logos .payment-method-card {
+  padding: 0;
+  border: none !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  border-radius: 1rem;
+  overflow: hidden !important;
+}
+
+.payment-methods-logos .payment-method-content {
+  width: 100%;
+  aspect-ratio: 300 / 140 !important;
+  min-height: 0;
+  height: auto;
+  padding: 0;
+  border: none !important;
+  border-radius: 1rem;
+  background: transparent !important;
+  box-shadow: none !important;
+  overflow: hidden !important;
+  display: block;
+}
+
+.payment-methods-logos .payment-method-content img {
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  object-fit: cover;
+  object-position: center !important;
+  display: block;
+  margin: 0;
+  opacity: 0.8 !important;
+  border-radius: 1rem;
+}
+
+.payment-methods-logos .payment-method-card input:checked + .payment-method-content {
+  border: none !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  transform: none !important;
+}
+
+.payment-methods-logos .payment-method-card input:checked + .payment-method-content img {
+  opacity: 1 !important;
+  transform: none !important;
+  outline: 0.18rem solid #ff1900 !important;
+  outline-offset: -0.18rem !important;
+}
+
+@media (max-width: 42rem) {
+  .payment-methods-logos {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+
+.payment-methods-logos {
+  display: grid;
+  grid-template-columns: repeat(3, 300px) !important;
+  gap: 1.25rem;
+  align-items: center !important;
+}
+
+.payment-methods-logos .payment-method-card {
+  width: 300px;
+  height: 140px;
+  padding: 0;
+  margin: 0;
+  border: none !important;
+  background: transparent !important;
+  border-radius: 1rem;
+  overflow: hidden !important;
+  display: block;
+}
+
+.payment-methods-logos .payment-method-card input {
+  position: absolute !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
+
+.payment-methods-logos .payment-method-content {
+  width: 300px;
+  height: 140px;
+  min-height: 0;
+  padding: 0;
+  margin: 0;
+  border: none !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  border-radius: 1rem;
+  overflow: hidden !important;
+  display: block;
+}
+
+.payment-methods-logos .payment-method-content img {
+  width: 300px;
+  height: 140px;
+  max-width: none;
+  max-height: none;
+  min-width: 300px;
+  min-height: 140px;
+  object-fit: cover;
+  object-position: center !important;
+  display: block;
+  margin: 0;
+  padding: 0;
+  border: none !important;
+  border-radius: 1rem;
+  opacity: 1 !important;
+  filter: none !important;
+  transform: none !important;
+}
+
+.payment-methods-logos .payment-method-content strong {
+  display: none;
+}
+
+.payment-methods-logos .payment-method-card input:checked + .payment-method-content {
+  border: none !important;
+  background: transparent !important;
+  box-shadow: 0 0 0 0.2rem rgba(255, 61, 46, 0.75) !important;
+  transform: none !important;
+}
+
+.payment-methods-logos .payment-method-card input:checked + .payment-method-content img {
+  transform: none !important;
+}
+
+@media (max-width: 62rem) {
+  .payment-methods-logos {
+    grid-template-columns: 1fr !important;
+  }
+
+  .payment-methods-logos .payment-method-card,
+  .payment-methods-logos .payment-method-content,
+  .payment-methods-logos .payment-method-content img {
+    width: 100%;
+    max-width: 300px;
+    height: 140px;
+    min-width: 0;
+  }
+}
+
+
+.payment-methods-logos .payment-method-card,
+.payment-methods-logos .payment-method-content {
+  box-sizing: border-box;
+}
+
+.payment-methods-logos .payment-method-card input:checked + .payment-method-content {
+  border: none !important;
+  background: transparent !important;
+  box-shadow: 0 0 0 0.12rem #ff3d2e !important;
+  border-radius: 1rem;
+  transform: none !important;
+}
+
+
+.payment-methods-logos {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: 1.25rem;
+  align-items: center !important;
+}
+
+.payment-methods-logos .payment-method-card {
+  width: 100%;
+  height: 140px;
+  padding: 0;
+  margin: 0;
+  border: none !important;
+  background: transparent !important;
+  border-radius: 1rem;
+  overflow: hidden !important;
+  display: block;
+  position: relative !important;
+  box-sizing: border-box;
+}
+
+.payment-methods-logos .payment-method-content {
+  width: 100%;
+  height: 140px;
+  min-height: 0;
+  padding: 0;
+  margin: 0;
+  border: none !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  border-radius: 1rem;
+  overflow: hidden !important;
+  display: block;
+  position: relative !important;
+  box-sizing: border-box;
+}
+
+.payment-methods-logos .payment-method-content img {
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  min-width: 0;
+  min-height: 0;
+  object-fit: cover;
+  object-position: center !important;
+  display: block;
+  margin: 0;
+  padding: 0;
+  border: none !important;
+  border-radius: 1rem;
+  opacity: 1 !important;
+  filter: none !important;
+  transform: none !important;
+  box-sizing: border-box;
+}
+
+.payment-methods-logos .payment-method-content::after {
+  content: "" !important;
+  position: absolute !important;
+  inset: 0.25rem !important;
+  border-radius: 0.8rem;
+  border: 0.12rem solid transparent !important;
+  pointer-events: none !important;
+  box-sizing: border-box;
+}
+
+.payment-methods-logos .payment-method-card input:checked + .payment-method-content {
+  border: none !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  outline: none !important;
+  transform: none !important;
+}
+
+.payment-methods-logos .payment-method-card input:checked + .payment-method-content::after {
+  border-color: #ff3d2e !important;
+}
+
+.payment-methods-logos .payment-method-card input:checked + .payment-method-content img {
+  transform: none !important;
+}
+
+.payment-methods-logos .payment-method-content strong {
+  display: none;
+}
+
+@media (max-width: 62rem) {
+  .payment-methods-logos {
+    grid-template-columns: 1fr !important;
+  }
+
+  .payment-methods-logos .payment-method-card,
+  .payment-methods-logos .payment-method-content {
+    height: 140px;
+  }
+}
+
+
+.payment-methods-logos .payment-method-content img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center !important;
+  background: #ffffff !important;
+}
+
+
+.payment-methods-logos {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: 1.25rem;
+}
+
+.payment-methods-logos .payment-method-card {
+  height: 140px;
+  padding: 0;
+  margin: 0;
+  border: none !important;
+  background: transparent !important;
+  border-radius: 1rem;
+  overflow: hidden !important;
+}
+
+.payment-methods-logos .payment-method-content {
+  width: 100%;
+  height: 140px;
+  min-height: 0;
+  padding: 0;
+  margin: 0;
+  border: none !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  border-radius: 1rem;
+  overflow: hidden !important;
+  display: block;
+}
+
+.payment-methods-logos .payment-method-content img {
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  object-fit: cover;
+  object-position: center !important;
+  display: block;
+  margin: 0;
+  padding: 0;
+  border: none !important;
+  border-radius: 1rem;
+  background: transparent !important;
+  opacity: 1 !important;
+  filter: none !important;
+}
+
+.payment-methods-logos .payment-method-content strong {
+  display: none;
+}
+
+.payment-methods-logos .payment-method-content::after {
+  content: "" !important;
+  position: absolute !important;
+  inset: 0.25rem !important;
+  border-radius: 0.8rem;
+  border: 0.12rem solid transparent !important;
+  pointer-events: none !important;
+}
+
+.payment-methods-logos .payment-method-card input:checked + .payment-method-content {
+  position: relative !important;
+  border: none !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  outline: none !important;
+}
+
+.payment-methods-logos .payment-method-card input:checked + .payment-method-content::after {
+  border-color: #ff3d2e !important;
+}
+
+@media (max-width: 62rem) {
+  .payment-methods-logos {
+    grid-template-columns: 1fr !important;
+  }
+}

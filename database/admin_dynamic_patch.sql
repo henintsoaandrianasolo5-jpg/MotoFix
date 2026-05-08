@@ -1,0 +1,20 @@
+CREATE TABLE IF NOT EXISTS `rendez_vous` (
+  `id` int(11) NOT NULL AUTO_INCREMENT,
+  `user_id` int(11) DEFAULT NULL,
+  `nom` varchar(100) NOT NULL,
+  `prenom` varchar(100) NOT NULL,
+  `telephone` varchar(50) NOT NULL,
+  `email` varchar(150) DEFAULT NULL,
+  `marque` varchar(100) NOT NULL,
+  `modele` varchar(100) DEFAULT NULL,
+  `service` varchar(150) NOT NULL,
+  `urgence` varchar(30) NOT NULL DEFAULT 'standard',
+  `date_souhaitee` date NOT NULL,
+  `heure_souhaitee` time NOT NULL,
+  `probleme` text DEFAULT NULL,
+  `statut` varchar(30) NOT NULL DEFAULT 'en_attente',
+  `created_at` timestamp NOT NULL DEFAULT current_timestamp(),
+  PRIMARY KEY (`id`),
+  KEY `idx_rendez_vous_user_id` (`user_id`),
+  CONSTRAINT `fk_rendez_vous_user` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`) ON DELETE SET NULL ON UPDATE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;

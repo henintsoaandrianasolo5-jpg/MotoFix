@@ -1,0 +1,234 @@
+// HEADER / NAV //
+
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: rgba(11, 15, 21, 0.88);
+    backdrop-filter: blur(0.625rem);
+    border-bottom: 0.0625rem solid rgba(255,255,255,0.04);
+}
+
+.header-bar {
+    min-height: 4.625rem;
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    gap: 1.375rem;
+}
+
+.brand-logo {
+    font-family: var(--font-main);
+    text-decoration: none;
+    font-size: 2.05rem;
+    font-weight: 900;
+    letter-spacing: 0.05rem;
+    line-height: 1;
+    display: inline-flex;
+    align-items: center;
+    white-space: nowrap;
+}
+
+.brand-moto {
+    color: var(--accent);
+}
+
+.brand-fix {
+    color: #ffffff;
+    margin-left: 0.125rem;
+}
+
+.main-nav {
+    font-family: var(--font-main);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.625rem;
+    flex-wrap: wrap;
+}
+
+.main-nav a {
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 0.95rem;
+    padding: 0.5rem 0.6875rem;
+    border-radius: 0.5rem;
+    border: 0.0625rem solid transparent;
+    transition: all 0.2s ease;
+    position: relative;
+}
+
+.main-nav a:hover {
+    color: #fff;
+    background: rgba(255,122,0,0.07);
+    border-color: rgba(255,122,0,0.15);
+}
+
+.main-nav a.active {
+    color: #ffffff;
+}
+
+.main-nav a.active::after {
+    content: "";
+    position: absolute;
+    left: 0.625rem;
+    right: 0.625rem;
+    bottom: -0.4375rem;
+    height: 0.125rem;
+    background: var(--accent);
+    border-radius: 0.625rem;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.header-actions a.active-icon {
+    border-color: rgba(255,122,0,0.28);
+    background: rgba(255,122,0,0.10);
+}
+
+.header-actions a,
+.menu-btn {
+    width: 2.25rem;
+    height: 2.25rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0.625rem;
+    border: 0.0625rem solid rgba(255,255,255,0.08);
+    background: rgba(255,255,255,0.02);
+    color: #fff;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.2s ease;
+    font-size: 0.95rem;
+}
+
+.header-actions a:hover,
+.menu-btn:hover {
+    border-color: rgba(255,122,0,0.25);
+    background: rgba(255,122,0,0.08);
+}
+
+.header-cart-link {
+    position: relative;
+    overflow: visible;
+}
+
+.cart-badge {
+    position: absolute;
+    top: -0.35rem;
+    right: -0.35rem;
+    min-width: 1.05rem;
+    height: 1.05rem;
+    padding: 0 0.2rem;
+    border-radius: 999rem;
+    background: #ff2a2a;
+    color: #fff;
+    font-size: 0.65rem;
+    font-weight: 700;
+    line-height: 1;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 0.125rem solid #11151c;
+    box-shadow: 0 0 0 0.0625rem rgba(255,255,255,0.06);
+}
+
+.menu-btn {
+    font-size: 1rem;
+}
+
+body.menu-open {
+    overflow: hidden;
+}
+
+.mobile-menu-toggle {
+    display: none;
+}
+
+@media (max-width: 62rem) {
+    .site-header {
+        overflow: visible;
+    }
+
+    .header-bar {
+        grid-template-columns: auto 1fr auto auto;
+        grid-template-areas: "brand . actions toggle" "nav nav nav nav";
+        gap: 0.875rem;
+        min-height: auto;
+        padding: 0.875rem 0;
+    }
+
+    .brand-logo {
+        grid-area: brand;
+        justify-self: start;
+    }
+
+    .mobile-menu-toggle {
+        display: inline-flex;
+        grid-area: toggle;
+        justify-self: end;
+        order: 3;
+    }
+
+    .header-actions {
+        grid-area: actions;
+        justify-self: end;
+        order: 2;
+    }
+
+    .main-nav {
+        grid-area: nav;
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: stretch;
+        justify-content: flex-start;
+        gap: 0.5rem;
+        padding: 0.875rem;
+        border-radius: 1rem;
+        border: 0.0625rem solid rgba(255,255,255,0.08);
+        background: rgba(11, 15, 21, 0.98);
+        box-shadow: 0 1rem 2.5rem rgba(0, 0, 0, 0.28);
+    }
+
+    .main-nav.is-open {
+        display: flex;
+    }
+
+    .main-nav a {
+        width: 100%;
+        padding: 0.85rem 0.95rem;
+        border-radius: 0.875rem;
+        border: 0.0625rem solid rgba(255,255,255,0.04);
+        background: rgba(255,255,255,0.02);
+    }
+
+    .main-nav a.active::after {
+        display: none;
+    }
+}
+
+@media (max-width: 40rem) {
+    .header-bar {
+        gap: 0.75rem;
+    }
+
+    .brand-logo {
+        font-size: 1.55rem;
+    }
+
+    .header-actions {
+        gap: 0.375rem;
+    }
+
+    .header-actions a,
+    .menu-btn {
+        width: 2.15rem;
+        height: 2.15rem;
+    }
+}

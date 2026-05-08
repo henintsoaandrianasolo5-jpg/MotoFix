@@ -1,0 +1,21 @@
+// VARIABLES //
+
+:root {
+  --bg: #0d1016;
+  --panel: #151923;
+  --panel-2: #12161d;
+  --card: #1b2029;
+  --line: #2a313d;
+  --text: #f3f5f8;
+  --muted: #b3bac7;
+  --accent: red;
+  --accent-2: #ff9a3d;
+  --shadow: 0 1.125rem 2.5rem rgba(0, 0, 0, 0.35);
+  --font-main: "bob", sans-serif;
+
+}
+
+@font-face {
+    font-family: "bob";
+    src: url("../fonts/Butterpop.ttf") format("truetype");
+}

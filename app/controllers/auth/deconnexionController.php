@@ -1,0 +1,15 @@
+<?php
+// CONTROLLER DECONNEXION //
+
+function deconnexionController()
+{
+    if (session_status() === PHP_SESSION_NONE) {
+        session_start();
+    }
+
+    $_SESSION = [];
+    session_destroy();
+
+    header('Location:/?url=connexion');
+    exit;
+}

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#11151c"/>
+      <stop offset="55%" stop-color="#181e28"/>
+      <stop offset="100%" stop-color="#0b0f15"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff7a00" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#ff3d2e" stop-opacity="0.85"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+  <circle cx="1280" cy="180" r="220" fill="#ff7a00" opacity="0.12"/>
+  <circle cx="280" cy="860" r="260" fill="#ff3d2e" opacity="0.1"/>
+  <path d="M110 690c120-110 225-165 350-175 140-10 270 35 405 25 115-9 214-56 320-127 70-46 135-76 225-86v78c-74 12-124 34-181 72-130 87-250 142-388 153-158 12-289-35-429-24-105 8-193 49-302 150z" fill="url(#accent)" opacity="0.75"/>
+  <path d="M200 620h305l88-72h228l88 72h244" fill="none" stroke="#ffffff" stroke-opacity="0.2" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="430" cy="700" r="92" fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="16"/>
+  <circle cx="1030" cy="700" r="92" fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="16"/>
+  <path d="M520 620h72l64-48h170l58 48h52" fill="none" stroke="#ffffff" stroke-opacity="0.18" stroke-width="8" stroke-linecap="round"/>
+  <text x="120" y="150" fill="#ffffff" fill-opacity="0.12" font-size="110" font-family="Arial, Helvetica, sans-serif" font-weight="700">MOTOFIX</text>
+</svg>

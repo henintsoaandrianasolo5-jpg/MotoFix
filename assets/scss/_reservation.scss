@@ -1,0 +1,246 @@
+// RESERVATION //
+
+.reservation-page {
+    padding: 1rem 0 1.5rem;
+}
+
+.reservation-hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-bottom: 1rem;
+    padding: 1rem 1.125rem;
+    border: 0.0625rem solid rgba(255,255,255,0.05);
+    border-radius: 1rem;
+    background: linear-gradient(180deg, rgba(255,255,255,0.015), rgba(255,255,255,0.005));
+    box-shadow: var(--shadow);
+}
+
+.reservation-hero-content h1 {
+    margin: 0 0 0.375rem 0;
+    color: #fff;
+    font-size: 1.6rem;
+}
+
+.reservation-hero-content p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.92rem;
+    max-width: 38rem;
+}
+
+.reservation-hero-actions {
+    display: flex;
+    gap: 0.625rem;
+    flex-wrap: wrap;
+}
+
+.reservation-layout {
+    display: grid;
+    grid-template-columns: 1.25fr 0.75fr;
+    gap: 1rem;
+    align-items: start;
+}
+
+.reservation-form-card,
+.reservation-side-card {
+    border: 0.0625rem solid rgba(255,255,255,0.05);
+    border-radius: 1rem;
+    background: linear-gradient(180deg, rgba(255,255,255,0.015), rgba(255,255,255,0.005));
+    box-shadow: var(--shadow);
+}
+
+.reservation-form-card {
+    padding: 1rem;
+}
+
+.reservation-card-head h2 {
+    margin: 0 0 0.375rem 0;
+    color: #fff;
+    font-size: 1.15rem;
+}
+
+.reservation-card-head p {
+    margin: 0 0 1rem 0;
+    color: var(--muted);
+    font-size: 0.88rem;
+}
+
+.reservation-form {
+    display: grid;
+    gap: 0.9rem;
+}
+
+.reservation-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.875rem;
+}
+
+.reservation-field {
+    display: grid;
+    gap: 0.375rem;
+}
+
+.reservation-field-full {
+    grid-column: 1 / -1;
+}
+
+.reservation-field label {
+    color: #fff;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.reservation-field input,
+.reservation-field select,
+.reservation-field textarea {
+    width: 100%;
+    border-radius: 0.75rem;
+    border: 0.0625rem solid rgba(255,255,255,0.09);
+    background: rgba(255,255,255,0.02);
+    color: #fff;
+    padding: 0 0.875rem;
+    outline: none;
+    font-size: 0.92rem;
+    transition: 0.2s ease;
+}
+
+.reservation-field input,
+.reservation-field select {
+    height: 2.875rem;
+}
+
+.reservation-field textarea {
+    min-height: 7.5rem;
+    padding: 0.75rem 0.875rem;
+    resize: vertical;
+}
+
+.reservation-field input::placeholder,
+.reservation-field textarea::placeholder {
+    color: #9aa3b1;
+}
+
+.reservation-field select option {
+    color: #000;
+}
+
+.reservation-field input:focus,
+.reservation-field select:focus,
+.reservation-field textarea:focus {
+    border-color: rgba(255,122,0,0.35);
+    background: rgba(255,255,255,0.03);
+}
+
+.reservation-form-actions {
+    display: flex;
+    gap: 0.625rem;
+    flex-wrap: wrap;
+}
+
+.reservation-form-actions .btn {
+    min-height: 2.875rem;
+}
+
+.reservation-side-card {
+    padding: 1rem;
+    position: sticky;
+    top: 5.5rem;
+}
+
+.reservation-side-card h2 {
+    margin: 0 0 0.75rem 0;
+    color: #fff;
+    font-size: 1.05rem;
+}
+
+.reservation-info-list {
+    display: grid;
+    gap: 0.75rem;
+    margin-bottom: 0.875rem;
+}
+
+.reservation-info-item {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 0.625rem;
+    align-items: start;
+    padding: 0.75rem;
+    border-radius: 0.75rem;
+    border: 0.0625rem solid rgba(255,255,255,0.05);
+    background: rgba(255,255,255,0.01);
+}
+
+.reservation-info-icon {
+    width: 2rem;
+    height: 2rem;
+    border-radius: 0.625rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255,122,0,0.08);
+    border: 0.0625rem solid rgba(255,122,0,0.14);
+    font-size: 0.95rem;
+}
+
+.reservation-info-item h3 {
+    margin: 0 0 0.2rem 0;
+    color: #fff;
+    font-size: 0.9rem;
+}
+
+.reservation-info-item p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.82rem;
+    line-height: 1.4;
+}
+
+.reservation-side-box {
+    border: 0.0625rem solid rgba(255,255,255,0.05);
+    border-radius: 0.75rem;
+    background: rgba(255,255,255,0.01);
+    padding: 0.75rem;
+    margin-bottom: 0.875rem;
+}
+
+.reservation-side-box h3 {
+    margin: 0 0 0.5rem 0;
+    color: #fff;
+    font-size: 0.9rem;
+}
+
+.reservation-side-box ul {
+    list-style: none;
+    display: grid;
+    gap: 0.4rem;
+    margin: 0;
+    padding: 0;
+}
+
+.reservation-side-box li {
+    position: relative;
+    padding-left: 0.85rem;
+    color: var(--muted);
+    font-size: 0.82rem;
+    line-height: 1.35;
+}
+
+.reservation-side-box li::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0.38rem;
+    width: 0.3rem;
+    height: 0.3rem;
+    border-radius: 999rem;
+    background: var(--accent);
+}
+
+.reservation-side-btn {
+    width: 100%;
+    min-height: 2.65rem;
+}
